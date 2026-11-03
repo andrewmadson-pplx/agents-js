@@ -38,6 +38,22 @@ import { WebSocket as WebSocket_2 } from 'ws';
 import type { WritableStreamDefaultWriter as WritableStreamDefaultWriter_2 } from 'node:stream/web';
 import { z } from 'zod';
 
+// Warning: (ae-forgotten-export) The symbol "OpenAITool" needs to be exported by the entry point index.d.ts
+//
+// @public
+export class FetchUrl extends OpenAITool {
+    constructor(input?: FetchUrlOptions);
+    // (undocumented)
+    readonly maxUrls: number | undefined;
+    // (undocumented)
+    toToolConfig(): Record<string, unknown>;
+}
+
+// @public
+export interface FetchUrlOptions {
+    maxUrls?: number;
+}
+
 // Warning: (ae-forgotten-export) The symbol "LLM_2" needs to be exported by the entry point index.d.ts
 //
 // @public
@@ -132,6 +148,38 @@ declare namespace responses {
     }
 }
 export { responses }
+
+// @public
+export type SearchType = 'web' | 'fast';
+
+// @public
+export class WebSearch extends OpenAITool {
+    constructor(input?: WebSearchOptions);
+    // (undocumented)
+    readonly filters: Record<string, unknown> | undefined;
+    // (undocumented)
+    readonly maxResults: number | undefined;
+    // (undocumented)
+    readonly maxTokens: number | undefined;
+    // (undocumented)
+    readonly maxTokensPerPage: number | undefined;
+    // (undocumented)
+    readonly searchType: SearchType | undefined;
+    // (undocumented)
+    toToolConfig(): Record<string, unknown>;
+    // (undocumented)
+    readonly userLocation: Record<string, unknown> | undefined;
+}
+
+// @public
+export interface WebSearchOptions {
+    filters?: Record<string, unknown>;
+    maxResults?: number;
+    maxTokens?: number;
+    maxTokensPerPage?: number;
+    searchType?: SearchType;
+    userLocation?: Record<string, unknown>;
+}
 
 // (No @packageDocumentation comment for this package)
 
