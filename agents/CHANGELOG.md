@@ -1,5 +1,11 @@
 # @livekit/agents
 
+## 1.11.1
+
+### Patch Changes
+
+- Exclude trailing VAD silence from speech duration when evaluating interruptions. - [#3078](https://github.com/livekit/agents-js/pull/3078) ([@rosetta-livekit-bot](https://github.com/apps/rosetta-livekit-bot))
+
 ## 1.11.0
 
 ### Minor Changes
